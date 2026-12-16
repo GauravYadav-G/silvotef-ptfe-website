@@ -1,0 +1,209 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #07080a;
+  --color-copper: #d4894a;
+  --color-ice: #e8eef3;
+}
+
+html {
+  background: #07080a;
+  color: #e8eef3;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #07080a;
+  color: #e8eef3;
+  font-family: var(--font-sans);
+  font-weight: 360;
+  letter-spacing: 0.01em;
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #d4894a;
+  color: #140d08;
+}
+
+:focus-visible {
+  outline: 1px solid #d4894a;
+  outline-offset: 3px;
+}
+
+section[id] {
+  scroll-margin-top: 84px;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(232, 238, 243, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(232, 238, 243, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 70;
+  opacity: 0.09;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+.cursor-ring,
+.cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 100;
+  border-radius: 999px;
+  mix-blend-mode: difference;
+}
+
+.cursor-dot {
+  width: 5px;
+  height: 5px;
+  margin: -2px 0 0 -2px;
+  background: #e8eef3;
+}
+
+.cursor-ring {
+  width: 34px;
+  height: 34px;
+  margin: -17px 0 0 -17px;
+  border: 1px solid rgba(232, 238, 243, 0.75);
+  transition: width 0.35s ease, height 0.35s ease, margin 0.35s ease;
+}
+
+.cursor-ring.is-hot {
+  width: 58px;
+  height: 58px;
+  margin: -29px 0 0 -29px;
+}
+
+@media (pointer: coarse) {
+  .cursor-ring,
+  .cursor-dot {
+    display: none;
+  }
+}
+
+@media (pointer: fine) {
+  body,
+  a,
+  button,
+  input,
+  textarea,
+  select,
+  label {
+    cursor: none;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #07080a;
+}
+::-webkit-scrollbar-thumb {
+  background: #3a332c;
+  border-radius: 99px;
+}
+
+.marquee-mask {
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+
+@keyframes ribbon {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.sv-ribbon {
+  animation: ribbon 36s linear infinite;
+}
+
+.marquee-mask:hover .sv-ribbon {
+  animation-play-state: paused;
+}
+
+.art-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: artspin 48s linear infinite;
+}
+
+@keyframes artspin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.art-pulse {
+  animation: artpulse 2.8s ease-in-out infinite;
+}
+
+@keyframes artpulse {
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.lane-node {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes lanemove {
+  to {
+    stroke-dashoffset: -20;
+  }
+}
+
+.lane-flow {
+  animation: lanemove 1.6s linear infinite;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.85);
+  cursor: pointer;
+}
+
+.line-mask {
+  overflow: hidden;
+  display: block;
+}
