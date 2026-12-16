@@ -30,9 +30,9 @@ export function Hero() {
   });
 
   return (
-    <section id="top" className="relative min-h-[100svh] overflow-hidden bg-[#07080a] text-white">
+    <section id="top" className="relative min-h-[100svh] overflow-hidden bg-[#060911] text-white">
       <img src={photos.spool} alt="" className="hero-photo absolute inset-0 h-[115%] w-full object-cover opacity-45" />
-      <div className="absolute inset-0 bg-gradient-to-r from-[#07080a] via-[#07080a]/80 to-[#07080a]/35" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#060911] via-[#060911]/80 to-[#060911]/35" />
       <div className="grid-bg absolute inset-0 opacity-60" />
 
       <div className="relative z-10 mx-auto flex min-h-[100svh] max-w-[1400px] flex-col px-5 pb-10 pt-8 md:px-8">
@@ -63,7 +63,7 @@ export function Hero() {
 
         <div className="mt-auto grid items-end gap-10 pb-6 pt-16 lg:grid-cols-[1.3fr_0.7fr]">
           <div>
-            <p className="hero-fade text-[11px] uppercase tracking-[0.28em] text-[#d4894a]">
+            <p className="hero-fade text-[11px] uppercase tracking-[0.28em] text-[#3b8ee0]">
               PTFE wires & cables · know what PTFE Electronics does
             </p>
             <h1 className="mt-4 font-display text-[clamp(2.8rem,7vw,6.4rem)] font-semibold leading-[0.9] tracking-[-0.03em]">
@@ -98,7 +98,7 @@ export function Hero() {
             <ul className="mt-4 space-y-3">
               {commitments.map((item) => (
                 <li key={item.title} className="border-t border-white/10 pt-3">
-                  <div className="text-[13px] text-[#d4894a]">{item.title}</div>
+                  <div className="text-[13px] text-[#3b8ee0]">{item.title}</div>
                   <div className="text-[13px] text-white/65">{item.text}</div>
                 </li>
               ))}

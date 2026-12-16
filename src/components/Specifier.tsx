@@ -80,7 +80,7 @@ export function Specifier({ initialFamily }: { initialFamily?: string }) {
                 onClick={() => setVoltage(v.id)}
                 className={cn(
                   "border px-2 py-3 text-left",
-                  voltage === v.id ? "border-[#d4894a] bg-white" : "border-black/10",
+                  voltage === v.id ? "border-[#3b8ee0] bg-white" : "border-black/10",
                 )}
               >
                 <div className="font-display text-lg">{v.id}</div>
@@ -123,7 +123,7 @@ export function Specifier({ initialFamily }: { initialFamily?: string }) {
                 onClick={() => setColour(c.name)}
                 className={cn(
                   "h-7 w-7 border",
-                  colour === c.name ? "border-[#d4894a] ring-2 ring-[#d4894a]" : "border-black/20",
+                  colour === c.name ? "border-[#3b8ee0] ring-2 ring-[#3b8ee0]" : "border-black/20",
                 )}
                 style={{ background: c.hex }}
                 aria-label={c.name}
@@ -139,7 +139,7 @@ export function Specifier({ initialFamily }: { initialFamily?: string }) {
                 onClick={() => setLength(n)}
                 className={cn(
                   "border px-3 py-1.5 text-[12px]",
-                  length === n ? "border-[#d4894a] text-[#8a5a32]" : "border-black/15",
+                  length === n ? "border-[#3b8ee0] text-[#8a5a32]" : "border-black/15",
                 )}
               >
                 {n}

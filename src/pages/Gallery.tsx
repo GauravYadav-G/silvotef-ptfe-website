@@ -13,7 +13,7 @@ const ratioClass = { tall: "aspect-[3/4]", wide: "aspect-[16/10]", square: "aspe
 function Visual({ item, big = false }: { item: GalleryItem; big?: boolean }) {
   if (item.art) {
     return (
-      <div className="grid h-full w-full place-items-center bg-gradient-to-b from-[#14171c] to-[#0a0c0f] p-8">
+      <div className="grid h-full w-full place-items-center bg-gradient-to-b from-[#14171c] to-[#080d17] p-8">
         <CableArt kind={item.art} className={cn("w-full", big ? "max-w-[420px]" : "max-w-[240px]")} />
       </div>
     );
@@ -60,7 +60,7 @@ export default function Gallery() {
         intro="Cross-section drawings of every family, with the industries the wire is used in. The original gallery ran on Flash, which browsers no longer support — this replaces it."
         crumbs={[{ label: "Gallery" }]}
       />
-      <section className="bg-[#0b0d10] text-white">
+      <section className="bg-[#0a101b] text-white">
         <div className="mx-auto max-w-[1400px] px-5 py-14 md:px-8">
           <div className="flex flex-wrap gap-2">
             {kinds.map((k) => (
@@ -72,7 +72,7 @@ export default function Gallery() {
                 }}
                 className={cn(
                   "border px-3 py-1.5 text-[12px]",
-                  kind === k ? "border-[#d4894a] text-[#d4894a]" : "border-white/15 text-white/55 hover:text-white",
+                  kind === k ? "border-[#3b8ee0] text-[#3b8ee0]" : "border-white/15 text-white/55 hover:text-white",
                 )}
               >
                 {k}
@@ -97,7 +97,7 @@ export default function Gallery() {
                   </div>
                 </div>
                 <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 to-transparent p-4 pt-12 opacity-0 transition group-hover:opacity-100 focus-visible:opacity-100">
-                  <p className="text-[11px] uppercase tracking-[0.16em] text-[#d4894a]">{item.kind}</p>
+                  <p className="text-[11px] uppercase tracking-[0.16em] text-[#3b8ee0]">{item.kind}</p>
                   <p className="font-display text-xl">{item.title}</p>
                 </div>
                 <span className="sr-only">{item.title}</span>
@@ -156,7 +156,7 @@ export default function Gallery() {
               </button>
             </div>
             <div className="mx-auto w-full max-w-5xl">
-              <p className="text-[11px] uppercase tracking-[0.18em] text-[#d4894a]">{current.kind}</p>
+              <p className="text-[11px] uppercase tracking-[0.18em] text-[#3b8ee0]">{current.kind}</p>
               <h3 className="font-display text-3xl">{current.title}</h3>
               <p className="mt-1 text-sm text-white/60">
                 {current.caption}

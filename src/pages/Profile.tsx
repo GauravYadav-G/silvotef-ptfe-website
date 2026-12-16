@@ -51,7 +51,7 @@ export default function Profile() {
         intro="PTFE Electronics (P) Ltd. is a leading manufacturer and exporter of premium quality PTFE (Teflon*) insulated electrical wires, hook-up and equipment wires, multicore cables, high-temperature cables, sleeves and tapes."
         crumbs={[{ label: "Profile" }]}
       />
-      <div ref={ref} className="bg-[#07080a] text-white">
+      <div ref={ref} className="bg-[#060911] text-white">
         <div className="mx-auto grid max-w-[1400px] gap-12 px-5 py-20 md:grid-cols-[200px_1fr] md:px-8">
           <aside className="hidden md:block">
             <ul className="sticky top-28 space-y-1 border-l border-white/10">
@@ -61,7 +61,7 @@ export default function Profile() {
                     onClick={() => jump(`#${id}`)}
                     className={cn(
                       "-ml-px block border-l py-2 pl-4 text-left text-[13px] transition",
-                      active === id ? "border-[#d4894a] text-white" : "border-transparent text-white/45 hover:text-white",
+                      active === id ? "border-[#3b8ee0] text-white" : "border-transparent text-white/45 hover:text-white",
                     )}
                   >
                     {label}
@@ -100,17 +100,17 @@ export default function Profile() {
               </p>
               <ul className="mt-6 grid gap-px border border-white/10 bg-white/10 sm:grid-cols-2">
                 {families.map((f) => (
-                  <li key={f.id} className="bg-[#07080a]">
+                  <li key={f.id} className="bg-[#060911]">
                     <Link to={`/products/${f.id}`} className="flex items-center justify-between gap-3 p-4 text-[14px] transition hover:bg-white/[0.04]">
                       <span>{f.name}</span>
-                      <span className="text-[#d4894a]">›</span>
+                      <span className="text-[#3b8ee0]">›</span>
                     </Link>
                   </li>
                 ))}
-                <li className="bg-[#07080a]">
+                <li className="bg-[#060911]">
                   <Link to="/specify" className="flex items-center justify-between gap-3 p-4 text-[14px] transition hover:bg-white/[0.04]">
                     <span>PTFE (Teflon*) Tapes</span>
-                    <span className="text-[#d4894a]">›</span>
+                    <span className="text-[#3b8ee0]">›</span>
                   </Link>
                 </li>
               </ul>
@@ -130,7 +130,7 @@ export default function Profile() {
                 applications, defence, aerospace, power supply systems, railway signalling, UPS systems, excavators and
                 many more.
               </p>
-              <blockquote data-reveal className="mt-6 border-l border-[#d4894a] pl-5 font-display text-2xl leading-snug text-white/90">
+              <blockquote data-reveal className="mt-6 border-l border-[#3b8ee0] pl-5 font-display text-2xl leading-snug text-white/90">
                 It is only the integration of the best people with modern technology that results in quality products.
               </blockquote>
             </section>
@@ -144,7 +144,7 @@ export default function Profile() {
               <div className="mt-6 grid gap-3 sm:grid-cols-3">
                 {rawMaterials.map((m) => (
                   <div key={m.name} data-reveal className="border border-white/10 p-5">
-                    <div className="font-display text-3xl text-[#d4894a]">{m.name}</div>
+                    <div className="font-display text-3xl text-[#3b8ee0]">{m.name}</div>
                     <p className="mt-2 text-sm text-white/60">{m.text}</p>
                   </div>
                 ))}
@@ -166,7 +166,7 @@ export default function Profile() {
                       ))}
                     </p>
                     <a
-                      className="mt-4 inline-block text-[13px] text-[#d4894a]"
+                      className="mt-4 inline-block text-[13px] text-[#3b8ee0]"
                       target="_blank"
                       rel="noopener noreferrer"
                       href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(o.query)}`}
@@ -188,7 +188,7 @@ export default function Profile() {
                   ["GST & IEC", "GST registered since 1 July 2017, and holder of an Import Export Code."],
                 ].map(([k, v]) => (
                   <li key={k} data-reveal className="grid gap-1 py-4 sm:grid-cols-[220px_1fr]">
-                    <span className="font-display text-xl text-[#d4894a]">{k}</span>
+                    <span className="font-display text-xl text-[#3b8ee0]">{k}</span>
                     <span className="text-sm text-white/70">{v}</span>
                   </li>
                 ))}

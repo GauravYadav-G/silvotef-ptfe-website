@@ -18,7 +18,7 @@ export default function Letter() {
         intro="A note of thanks, and a statement of what the works promises in return."
         crumbs={[{ label: "Director’s message" }]}
       />
-      <article ref={ref} className="bg-[#07080a] text-white">
+      <article ref={ref} className="bg-[#060911] text-white">
         <div className="mx-auto max-w-3xl px-5 py-20 md:px-8">
           <p data-reveal className="font-display text-3xl">
             {salutation}
@@ -29,14 +29,14 @@ export default function Letter() {
               data-reveal
               className={
                 i === 0
-                  ? "mt-6 text-[18px] leading-[1.75] text-white/80 first-letter:float-left first-letter:mr-3 first-letter:font-display first-letter:text-7xl first-letter:leading-[0.8] first-letter:text-[#d4894a]"
+                  ? "mt-6 text-[18px] leading-[1.75] text-white/80 first-letter:float-left first-letter:mr-3 first-letter:font-display first-letter:text-7xl first-letter:leading-[0.8] first-letter:text-[#3b8ee0]"
                   : "mt-6 text-[18px] leading-[1.75] text-white/80"
               }
             >
               {p}
             </p>
           ))}
-          <p data-reveal className="mt-8 border-l border-[#d4894a] pl-5 font-display text-3xl leading-snug">
+          <p data-reveal className="mt-8 border-l border-[#3b8ee0] pl-5 font-display text-3xl leading-snug">
             {closing}
           </p>
           <div data-reveal className="mt-14 border-t border-white/10 pt-6">

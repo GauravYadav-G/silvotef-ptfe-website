@@ -42,7 +42,7 @@ export function Ribbon() {
       <div className="sv-ribbon flex w-max gap-8">
         {row.map((item, i) => (
           <span key={`${item}-${i}`} className="text-[11px] uppercase tracking-[0.22em] text-white/45">
-            {item} <span className="text-[#d4894a]">·</span>
+            {item} <span className="text-[#3b8ee0]">·</span>
           </span>
         ))}
       </div>
@@ -66,7 +66,7 @@ export function Intro() {
   );
   const chips = ["Marine", "Defence", "Aerospace", "Power supply systems", "Railway & radar signalling", "Excavators"];
   return (
-    <section id="works" ref={ref} className="bg-[#07080a] text-white">
+    <section id="works" ref={ref} className="bg-[#060911] text-white">
       <div className="mx-auto grid max-w-[1400px] gap-12 px-5 py-24 md:grid-cols-12 md:px-8 md:py-28">
         <div className="md:col-span-5">
           <Kicker data-reveal>PTFE wires & cables</Kicker>
@@ -153,7 +153,7 @@ export function Commitment() {
     },
   ];
   return (
-    <section ref={ref} className="border-y border-white/10 bg-[#0b0d10] text-white">
+    <section ref={ref} className="border-y border-white/10 bg-[#0a101b] text-white">
       <div className="mx-auto grid max-w-[1400px] gap-12 px-5 py-24 md:grid-cols-2 md:px-8">
         <div>
           <Kicker>Our commitment</Kicker>
@@ -163,7 +163,7 @@ export function Commitment() {
           <ul className="mt-8">
             {commitmentList.map((t) => (
               <li key={t} data-reveal className="flex gap-4 border-t border-white/10 py-5">
-                <svg viewBox="0 0 24 24" className="mt-1 h-5 w-5 shrink-0 text-[#d4894a]" fill="none" stroke="currentColor" strokeWidth="1.6">
+                <svg viewBox="0 0 24 24" className="mt-1 h-5 w-5 shrink-0 text-[#3b8ee0]" fill="none" stroke="currentColor" strokeWidth="1.6">
                   <path d="M3 12h15M12 5l7 7-7 7" />
                 </svg>
                 <span className="text-[17px] leading-snug text-white/85">{t}</span>
@@ -175,14 +175,14 @@ export function Commitment() {
           {tiles.map((t) => {
             const inner = (
               <>
-                <span className="text-[11px] uppercase tracking-[0.2em] text-[#d4894a]">{t.kicker}</span>
+                <span className="text-[11px] uppercase tracking-[0.2em] text-[#3b8ee0]">{t.kicker}</span>
                 <span className="mt-3 block font-display text-3xl font-semibold leading-none">{t.title}</span>
                 <span className="mt-3 block text-[13px] leading-relaxed text-white/60">{t.text}</span>
                 <span className="mt-6 block text-[12px] text-white/85">{t.action}</span>
               </>
             );
             const cls =
-              "group relative flex h-full flex-col border border-white/12 bg-gradient-to-b from-white/[0.04] to-transparent p-5 text-left transition hover:border-[#d4894a]/70";
+              "group relative flex h-full flex-col border border-white/12 bg-gradient-to-b from-white/[0.04] to-transparent p-5 text-left transition hover:border-[#3b8ee0]/70";
             return t.href ? (
               <motion.a
                 key={t.key}
@@ -232,11 +232,11 @@ export function StatsBand() {
     { scope: ref },
   );
   return (
-    <section ref={ref} className="bg-[#07080a] text-white">
+    <section ref={ref} className="bg-[#060911] text-white">
       <div className="mx-auto grid max-w-[1400px] grid-cols-2 gap-px bg-white/10 px-5 md:grid-cols-3 md:px-8 lg:grid-cols-6">
         {stats.map((s) => (
-          <div key={s.label} className="bg-[#07080a] px-3 py-10">
-            <div className="font-display text-5xl font-semibold text-[#d4894a]">
+          <div key={s.label} className="bg-[#060911] px-3 py-10">
+            <div className="font-display text-5xl font-semibold text-[#3b8ee0]">
               <span className="stat-num" data-end={s.end}>
                 0
               </span>
@@ -254,7 +254,7 @@ export function PtfeAdvantages() {
   const [tab, setTab] = useState(advantages[0].id);
   const current = advantages.find((a) => a.id === tab) ?? advantages[0];
   return (
-    <section className="bg-[#07080a] text-white">
+    <section className="bg-[#060911] text-white">
       <div className="mx-auto max-w-[1400px] px-5 py-24 md:px-8">
         <Kicker>Why PTFE</Kicker>
         <h2 className="mt-4 max-w-3xl font-display text-[clamp(2.4rem,5vw,4.2rem)] font-semibold leading-[0.95]">
@@ -269,7 +269,7 @@ export function PtfeAdvantages() {
                   onClick={() => setTab(a.id)}
                   className={cn(
                     "border px-4 py-2 text-[13px] transition",
-                    tab === a.id ? "border-[#d4894a] text-[#d4894a]" : "border-white/15 text-white/55 hover:text-white",
+                    tab === a.id ? "border-[#3b8ee0] text-[#3b8ee0]" : "border-white/15 text-white/55 hover:text-white",
                   )}
                 >
                   {a.label}
@@ -285,7 +285,7 @@ export function PtfeAdvantages() {
                   cy="100"
                   r="86"
                   fill="none"
-                  stroke="#d4894a"
+                  stroke="#3b8ee0"
                   strokeWidth="2"
                   strokeLinecap="round"
                   initial={{ pathLength: 0 }}
@@ -324,7 +324,7 @@ export function PtfeAdvantages() {
                   variants={{ hidden: { opacity: 0, x: 24 }, show: { opacity: 1, x: 0 } }}
                   className="flex gap-4 border-t border-white/10 py-5"
                 >
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-[#d4894a]" />
+                  <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-[#3b8ee0]" />
                   <span className="text-[17px] leading-snug text-white/80">{p}</span>
                 </motion.li>
               ))}
@@ -339,7 +339,7 @@ export function PtfeAdvantages() {
 export function KeyApplications() {
   const [on, setOn] = useState(keyApplications[0].id);
   return (
-    <section className="border-t border-white/10 bg-[#0b0d10] text-white">
+    <section className="border-t border-white/10 bg-[#0a101b] text-white">
       <div className="mx-auto max-w-[1400px] px-5 py-24 md:px-8">
         <Kicker>Key applications</Kicker>
         <div className="mt-4 flex flex-wrap items-end justify-between gap-6">
@@ -431,7 +431,7 @@ export function Process() {
     { scope: ref },
   );
   return (
-    <section ref={ref} className="bg-[#07080a] text-white">
+    <section ref={ref} className="bg-[#060911] text-white">
       <div className="mx-auto grid max-w-[1400px] gap-12 px-5 py-24 md:grid-cols-[0.8fr_1.2fr] md:px-8">
         <div className="md:sticky md:top-28 md:self-start">
           <Kicker>How a reel is made</Kicker>
@@ -444,7 +444,7 @@ export function Process() {
           <ul className="mt-6 space-y-3">
             {rawMaterials.map((m) => (
               <li key={m.name} className="flex gap-4 border-t border-white/10 pt-3">
-                <span className="w-24 shrink-0 font-display text-xl text-[#d4894a]">{m.name}</span>
+                <span className="w-24 shrink-0 font-display text-xl text-[#3b8ee0]">{m.name}</span>
                 <span className="text-sm text-white/60">{m.text}</span>
               </li>
             ))}
@@ -452,10 +452,10 @@ export function Process() {
         </div>
         <ol ref={list} className="relative">
           <span className="absolute bottom-0 left-[19px] top-0 w-px bg-white/10" />
-          <span className="proc-line absolute bottom-0 left-[19px] top-0 w-px origin-top scale-y-0 bg-[#d4894a]" />
+          <span className="proc-line absolute bottom-0 left-[19px] top-0 w-px origin-top scale-y-0 bg-[#3b8ee0]" />
           {steps.map((s) => (
             <li key={s.n} className="proc-step relative grid grid-cols-[40px_1fr] gap-5 pb-12">
-              <span className="relative z-10 grid h-10 w-10 place-items-center border border-[#d4894a]/70 bg-[#07080a] text-[12px] tracking-[0.14em] text-[#d4894a]">
+              <span className="relative z-10 grid h-10 w-10 place-items-center border border-[#3b8ee0]/70 bg-[#060911] text-[12px] tracking-[0.14em] text-[#3b8ee0]">
                 {s.n}
               </span>
               <div className="pt-1">
@@ -536,7 +536,7 @@ export function ExportLanes() {
   );
 
   return (
-    <section ref={ref} className="border-t border-white/10 bg-[#0b0d10] text-white">
+    <section ref={ref} className="border-t border-white/10 bg-[#0a101b] text-white">
       <div className="mx-auto grid max-w-[1400px] items-center gap-10 px-5 py-24 lg:grid-cols-[0.82fr_1.18fr] lg:gap-12 md:px-8">
         <div>
           <Kicker>Export</Kicker>
@@ -561,7 +561,7 @@ export function ExportLanes() {
                   className={cn(
                     "group flex items-center justify-between border px-3.5 py-2.5 text-left transition",
                     isSelected
-                      ? "border-[#d4894a] bg-[#d4894a]/10 text-white"
+                      ? "border-[#3b8ee0] bg-[#3b8ee0]/10 text-white"
                       : "border-white/10 bg-white/[0.015] text-white/65 hover:border-white/25 hover:text-white",
                   )}
                 >
@@ -569,14 +569,14 @@ export function ExportLanes() {
                     <span
                       className={cn(
                         "font-display text-[11px] tracking-[0.14em]",
-                        isSelected ? "text-[#d4894a]" : "text-white/35 group-hover:text-white/60",
+                        isSelected ? "text-[#3b8ee0]" : "text-white/35 group-hover:text-white/60",
                       )}
                     >
                       {r.code}
                     </span>
                     <span className="text-[13px]">{r.name}</span>
                   </span>
-                  <span className={cn("text-[11px]", isSelected ? "text-[#d4894a]" : "text-white/25")}>›</span>
+                  <span className={cn("text-[11px]", isSelected ? "text-[#3b8ee0]" : "text-white/25")}>›</span>
                 </button>
               );
             })}
@@ -588,19 +588,19 @@ export function ExportLanes() {
               ["IEC", "Import-export code"],
               ["100%", "Tested dispatch"],
             ].map(([val, lbl]) => (
-              <div key={lbl} className="bg-[#0b0d10] px-3 py-3">
-                <div className="font-display text-xl text-[#d4894a]">{val}</div>
+              <div key={lbl} className="bg-[#0a101b] px-3 py-3">
+                <div className="font-display text-xl text-[#3b8ee0]">{val}</div>
                 <div className="mt-0.5 text-[11px] text-white/45">{lbl}</div>
               </div>
             ))}
           </div>
         </div>
 
-        <div className="border border-white/10 bg-[#07080a] p-4 md:p-5">
+        <div className="border border-white/10 bg-[#060911] p-4 md:p-5">
           <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3 text-[10px] uppercase tracking-[0.2em] text-white/45">
             <span>Origin · Ghaziabad Works (28.67° N, 77.45° E)</span>
-            <span className="flex items-center gap-2 text-[#d4894a]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#d4894a] animate-pulse" />
+            <span className="flex items-center gap-2 text-[#3b8ee0]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#3b8ee0] animate-pulse" />
               Global Export Corridors
             </span>
           </div>
@@ -640,7 +640,7 @@ export function ExportLanes() {
                     <path
                       d={r.path}
                       fill="none"
-                      stroke={isSelected ? "rgba(212,137,74,0.85)" : "rgba(212,137,74,0.22)"}
+                      stroke={isSelected ? "rgba(59,142,224,0.85)" : "rgba(59,142,224,0.22)"}
                       strokeWidth={isSelected ? 1.8 : 1}
                       className="lane transition-all duration-300"
                     />
@@ -648,7 +648,7 @@ export function ExportLanes() {
                       <path
                         d={r.path}
                         fill="none"
-                        stroke="#f6c79a"
+                        stroke="#8cc4f8"
                         strokeWidth="2"
                         strokeDasharray="4 14"
                         className="lane-flow"
@@ -674,8 +674,8 @@ export function ExportLanes() {
                         cx={r.tx}
                         cy={r.ty}
                         r={10}
-                        fill="rgba(212,137,74,0.16)"
-                        stroke="rgba(212,137,74,0.65)"
+                        fill="rgba(59,142,224,0.16)"
+                        stroke="rgba(59,142,224,0.65)"
                         strokeWidth="1"
                       />
                     )}
@@ -684,8 +684,8 @@ export function ExportLanes() {
                       cx={r.tx}
                       cy={r.ty}
                       r={isSelected ? 4.5 : 3.2}
-                      fill={isSelected ? "#d4894a" : "#07080a"}
-                      stroke="#d4894a"
+                      fill={isSelected ? "#3b8ee0" : "#060911"}
+                      stroke="#3b8ee0"
                       strokeWidth={isSelected ? 1.8 : 1.3}
                     />
                   </g>
@@ -709,7 +709,7 @@ export function ExportLanes() {
                       height="24"
                       rx="2"
                       fill="rgba(7,8,10,0.94)"
-                      stroke="rgba(212,137,74,0.65)"
+                      stroke="rgba(59,142,224,0.65)"
                       strokeWidth="1"
                     />
                     <text
@@ -728,8 +728,8 @@ export function ExportLanes() {
               })()}
 
               {/* Ghaziabad Origin Hub */}
-              <circle className="lane-node" cx={hx} cy={hy} r="14" fill="#d4894a" fillOpacity="0.16" stroke="rgba(212,137,74,0.55)" strokeWidth="1" />
-              <circle className="lane-node" cx={hx} cy={hy} r="4.5" fill="#d4894a" />
+              <circle className="lane-node" cx={hx} cy={hy} r="14" fill="#3b8ee0" fillOpacity="0.16" stroke="rgba(59,142,224,0.55)" strokeWidth="1" />
+              <circle className="lane-node" cx={hx} cy={hy} r="4.5" fill="#3b8ee0" />
               <g pointerEvents="none">
                 <rect
                   x={hx - 88}
@@ -760,7 +760,7 @@ export function ExportLanes() {
             <div>
               <div className="text-[10px] uppercase tracking-[0.2em] text-white/40">Selected Corridor</div>
               <div className="mt-0.5 font-display text-lg text-white">
-                Ghaziabad (IN) <span className="text-[#d4894a]">→</span> {activeRoute.name} ({activeRoute.code})
+                Ghaziabad (IN) <span className="text-[#3b8ee0]">→</span> {activeRoute.name} ({activeRoute.code})
               </div>
             </div>
             <div className="flex items-center gap-6 text-[12px] text-white/65">
@@ -770,7 +770,7 @@ export function ExportLanes() {
               </div>
               <div>
                 <span className="block text-[10px] uppercase tracking-[0.18em] text-white/40">Approx. Span</span>
-                <span className="text-[#d4894a]">{activeRoute.distance}</span>
+                <span className="text-[#3b8ee0]">{activeRoute.distance}</span>
               </div>
             </div>
           </div>
@@ -786,7 +786,7 @@ export function DirectorTeaser() {
       <img src={photos.spool} alt="" className="absolute inset-0 h-full w-full object-cover opacity-20" />
       <div className="absolute inset-0 bg-gradient-to-r from-black via-black/85 to-black/40" />
       <div className="relative mx-auto max-w-[1100px] px-5 py-28 md:px-8">
-        <span className="font-display text-8xl leading-none text-[#d4894a]/60">“</span>
+        <span className="font-display text-8xl leading-none text-[#3b8ee0]/60">“</span>
         <motion.blockquote
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -811,7 +811,7 @@ export function FAQ({ limit }: { limit?: number }) {
   const [open, setOpen] = useState<number | null>(0);
   const list = limit ? faqs.slice(0, limit) : faqs;
   return (
-    <section className="bg-[#07080a] text-white">
+    <section className="bg-[#060911] text-white">
       <div className="mx-auto grid max-w-[1400px] gap-12 px-5 py-24 md:grid-cols-[0.7fr_1.3fr] md:px-8">
         <div>
           <Kicker>Questions</Kicker>
@@ -828,7 +828,7 @@ export function FAQ({ limit }: { limit?: number }) {
                 className="flex w-full items-center justify-between gap-4 py-5 text-left"
               >
                 <span className="font-display text-xl md:text-2xl">{f.q}</span>
-                <motion.span animate={{ rotate: open === i ? 45 : 0 }} className="text-2xl leading-none text-[#d4894a]">
+                <motion.span animate={{ rotate: open === i ? 45 : 0 }} className="text-2xl leading-none text-[#3b8ee0]">
                   +
                 </motion.span>
               </button>
@@ -855,9 +855,9 @@ export function FAQ({ limit }: { limit?: number }) {
 
 export function CtaBand() {
   return (
-    <section className="bg-[#07080a] px-5 pb-24 text-white md:px-8">
-      <div className="relative mx-auto max-w-[1400px] overflow-hidden border border-[#d4894a]/40 bg-gradient-to-br from-[#2a1a0e] via-[#14110d] to-[#07080a] p-8 md:p-14">
-        <div className="absolute -right-20 -top-24 h-72 w-72 rounded-full bg-[#d4894a]/25 blur-[90px]" />
+    <section className="bg-[#060911] px-5 pb-24 text-white md:px-8">
+      <div className="relative mx-auto max-w-[1400px] overflow-hidden border border-[#3b8ee0]/40 bg-gradient-to-br from-[#2a1a0e] via-[#0e1a2b] to-[#060911] p-8 md:p-14">
+        <div className="absolute -right-20 -top-24 h-72 w-72 rounded-full bg-[#3b8ee0]/25 blur-[90px]" />
         <div className="relative grid items-end gap-8 lg:grid-cols-[1.3fr_0.7fr]">
           <div>
             <Kicker>Ready when you are</Kicker>

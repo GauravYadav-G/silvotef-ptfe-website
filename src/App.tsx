@@ -86,7 +86,7 @@ function Pages() {
       <Footer />
       <motion.div
         aria-hidden
-        className="pointer-events-none fixed inset-0 z-[85] grid place-items-center bg-[#0b0d10]"
+        className="pointer-events-none fixed inset-0 z-[85] grid place-items-center bg-[#0a101b]"
         initial={false}
         animate={{ y: phase === "in" ? "0%" : phase === "out" ? "100%" : "-100%" }}
         transition={{ duration: phase === "idle" ? 0 : 0.52, ease: [0.76, 0, 0.24, 1] }}

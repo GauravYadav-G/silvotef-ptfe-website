@@ -65,7 +65,7 @@ function NavPanel() {
       animate={{ y: 0 }}
       exit={{ y: "-100%" }}
       transition={{ duration: 0.65, ease }}
-      className="absolute inset-0 overflow-y-auto bg-[#07080a] px-6 py-6 text-white"
+      className="absolute inset-0 overflow-y-auto bg-[#060911] px-6 py-6 text-white"
     >
       <div className="flex items-center justify-between">
         <OfficialLogo imgClassName="h-7" />
@@ -100,7 +100,7 @@ function NavPanel() {
             </Link>
           ))}
         </div>
-        <button onClick={() => open({ type: "enquiry" })} className="mt-8 text-sm text-[#d4894a]">
+        <button onClick={() => open({ type: "enquiry" })} className="mt-8 text-sm text-[#3b8ee0]">
           Open enquiry
         </button>
       </nav>
@@ -161,7 +161,7 @@ function StandardPanel({ id }: { id: string }) {
   if (!standard) return null;
   return (
     <div>
-      <p className="font-display text-4xl text-[#d4894a]">{standard.code}</p>
+      <p className="font-display text-4xl text-[#3b8ee0]">{standard.code}</p>
       <h3 className="mt-2 font-display text-3xl">{standard.title}</h3>
       <p className="mt-4 text-sm leading-relaxed text-white/70">{standard.text}</p>
     </div>

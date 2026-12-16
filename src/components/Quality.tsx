@@ -13,9 +13,9 @@ export function Standards() {
         <button
           key={s.id}
           onClick={() => open({ type: "standard", id: s.id })}
-          className="border border-white/10 p-5 text-left transition hover:border-[#d4894a]/60"
+          className="border border-white/10 p-5 text-left transition hover:border-[#3b8ee0]/60"
         >
-          <div className="font-display text-2xl text-[#d4894a]">{s.code}</div>
+          <div className="font-display text-2xl text-[#3b8ee0]">{s.code}</div>
           <div className="mt-2 text-[12px] uppercase tracking-[0.16em] text-white/45">{s.title}</div>
           <p className="mt-3 text-sm leading-relaxed text-white/65">{s.text}</p>
         </button>
@@ -34,14 +34,14 @@ export function TestGrid() {
           onMouseEnter={() => setHover(i)}
           onMouseLeave={() => setHover(null)}
           className={cn(
-            "relative flex items-center gap-4 bg-[#0b0d10] p-5 transition-colors",
-            hover === i && "bg-[#14110d]",
+            "relative flex items-center gap-4 bg-[#0a101b] p-5 transition-colors",
+            hover === i && "bg-[#0e1a2b]",
           )}
         >
-          <span className="text-[11px] tracking-[0.2em] text-[#d4894a]">{String(i + 1).padStart(2, "0")}</span>
+          <span className="text-[11px] tracking-[0.2em] text-[#3b8ee0]">{String(i + 1).padStart(2, "0")}</span>
           <span className="text-[14px] text-white/80">{t}</span>
           <motion.span
-            className="absolute bottom-0 left-0 h-px bg-[#d4894a]"
+            className="absolute bottom-0 left-0 h-px bg-[#3b8ee0]"
             initial={false}
             animate={{ width: hover === i ? "100%" : "0%" }}
             transition={{ duration: 0.35 }}
@@ -69,7 +69,7 @@ export function VoltageGauge() {
             onClick={() => setId(v.id)}
             className={cn(
               "border px-4 py-2 text-left",
-              id === v.id ? "border-[#d4894a] text-[#d4894a]" : "border-white/15 text-white/60",
+              id === v.id ? "border-[#3b8ee0] text-[#3b8ee0]" : "border-white/15 text-white/60",
             )}
           >
             <span className="block font-display text-xl">{v.id}</span>
@@ -85,11 +85,11 @@ export function VoltageGauge() {
           <div key={row.label}>
             <div className="flex items-baseline justify-between">
               <span className="text-[12px] uppercase tracking-[0.16em] text-white/50">{row.label}</span>
-              <span className="font-display text-3xl text-[#d4894a]">{row.text}</span>
+              <span className="font-display text-3xl text-[#3b8ee0]">{row.text}</span>
             </div>
             <div className="mt-2 h-2 bg-white/10">
               <motion.div
-                className="h-full bg-gradient-to-r from-[#d4894a] to-[#f0b27a]"
+                className="h-full bg-gradient-to-r from-[#3b8ee0] to-[#7ab8f5]"
                 initial={false}
                 animate={{ width: `${(row.value / max) * 100}%` }}
                 transition={{ type: "spring", stiffness: 90, damping: 18 }}
@@ -119,9 +119,9 @@ export function TempDuty() {
   return (
     <div className="border border-white/10 p-6 md:p-8">
       <Kicker>Temperature duty</Kicker>
-      <div className="mt-4 font-display text-6xl text-[#d4894a]">{temp}°C</div>
+      <div className="mt-4 font-display text-6xl text-[#3b8ee0]">{temp}°C</div>
       <div className="relative mt-8 h-3 bg-white/10">
-        <div className="absolute inset-y-0 bg-[#d4894a]/35" style={{ left: `${pos(-65)}%`, width: `${pos(260) - pos(-65)}%` }} />
+        <div className="absolute inset-y-0 bg-[#3b8ee0]/35" style={{ left: `${pos(-65)}%`, width: `${pos(260) - pos(-65)}%` }} />
         <div className="absolute inset-y-0 bg-[#e8eef3]/10" style={{ left: `${pos(260)}%`, right: 0 }} />
         <motion.div
           className="absolute -top-1 h-5 w-[3px] bg-white"
@@ -136,7 +136,7 @@ export function TempDuty() {
         max={maxT}
         value={temp}
         onChange={(e) => setTemp(Number(e.target.value))}
-        className="mt-5 w-full accent-[#d4894a]"
+        className="mt-5 w-full accent-[#3b8ee0]"
         aria-label="Temperature duty"
       />
       <div className="relative mt-1 h-4 text-[11px] text-white/35">
@@ -146,7 +146,7 @@ export function TempDuty() {
         </span>
         <span className="absolute right-0">1500</span>
       </div>
-      <p className={cn("mt-6 text-sm leading-relaxed", temp > 260 ? "text-[#e4a56a]" : "text-white/75")}>{verdict}</p>
+      <p className={cn("mt-6 text-sm leading-relaxed", temp > 260 ? "text-[#2878c0]" : "text-white/75")}>{verdict}</p>
     </div>
   );
 }

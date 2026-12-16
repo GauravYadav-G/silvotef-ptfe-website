@@ -511,7 +511,7 @@ export const rawMaterials = [
 export const strengths = [
   "Testing of 100% supplies",
   "Quick and cost effective delivery of small orders",
-  "Plant equipped with all modern machineries and equipments",
+  "Plant equipped with modern machinery and testing equipment",
   "Quick delivery of orders supported by large manufacturing capacity",
   "Custom designing of high temperature cables sustainable even up to 1500°C",
   "Seasoned professional experts for designing complex and critical customer needs",

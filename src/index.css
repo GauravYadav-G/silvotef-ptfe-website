@@ -3,13 +3,13 @@
 @theme {
   --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
-  --color-ink: #07080a;
-  --color-copper: #d4894a;
+  --color-ink: #060911;
+  --color-brand: #3b8ee0;
   --color-ice: #e8eef3;
 }
 
 html {
-  background: #07080a;
+  background: #060911;
   color: #e8eef3;
 }
 
@@ -21,7 +21,7 @@ body,
 
 body {
   margin: 0;
-  background: #07080a;
+  background: #060911;
   color: #e8eef3;
   font-family: var(--font-sans);
   font-weight: 360;
@@ -32,12 +32,12 @@ body {
 }
 
 ::selection {
-  background: #d4894a;
+  background: #3b8ee0;
   color: #140d08;
 }
 
 :focus-visible {
-  outline: 1px solid #d4894a;
+  outline: 1px solid #3b8ee0;
   outline-offset: 3px;
 }
 
@@ -129,7 +129,7 @@ select {
   height: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #07080a;
+  background: #060911;
 }
 ::-webkit-scrollbar-thumb {
   background: #3a332c;

@@ -27,7 +27,7 @@ export function ContactForm() {
   if (refCode) {
     return (
       <div>
-        <p className="text-[11px] uppercase tracking-[0.2em] text-[#d4894a]">Enquiry composed</p>
+        <p className="text-[11px] uppercase tracking-[0.2em] text-[#3b8ee0]">Enquiry composed</p>
         <h3 className="mt-3 font-display text-4xl">{refCode}</h3>
         <p className="mt-3 text-sm leading-relaxed text-white/65">
           This brief lives in your browser. Open your mail client to send it to the works — it is not transmitted until
@@ -35,7 +35,7 @@ export function ContactForm() {
         </p>
         <div className="mt-6 flex flex-wrap items-center gap-4">
           <a
-            className="inline-block bg-[#d4894a] px-5 py-2.5 text-[13px] text-[#1a1008]"
+            className="inline-block bg-[#2878c0] px-5 py-2.5 text-[13px] text-white hover:bg-[#3b8ee0]"
             href={`mailto:${contactInfo.emails[0]}?subject=${encodeURIComponent(`Silvotef enquiry ${refCode}`)}&body=${encodeURIComponent(brief())}`}
           >
             Email this enquiry
@@ -82,7 +82,7 @@ export function ContactForm() {
           onChange={(e) => setMessage(e.target.value)}
         />
       </Field>
-      <button type="button" onClick={() => go("/specify")} className="text-[13px] text-[#d4894a]">
+      <button type="button" onClick={() => go("/specify")} className="text-[13px] text-[#3b8ee0]">
         {lines.length
           ? `${lines.length} line${lines.length > 1 ? "s" : ""} will be attached ›`
           : "No lines attached — specify one first ›"}
@@ -153,7 +153,7 @@ export function Footer() {
               {contactInfo.emails[0]}
             </a>
           </p>
-          <button onClick={() => open({ type: "enquiry" })} className="mt-5 text-[12px] text-[#d4894a]">
+          <button onClick={() => open({ type: "enquiry" })} className="mt-5 text-[12px] text-[#3b8ee0]">
             Open your enquiry ›
           </button>
         </div>

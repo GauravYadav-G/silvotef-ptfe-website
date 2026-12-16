@@ -15,11 +15,11 @@ export function Policy() {
         intro="Quality, customer and business policy, compiled from the company’s published statements."
         crumbs={[{ label: "Policy" }]}
       />
-      <section ref={ref} className="bg-[#07080a] text-white">
+      <section ref={ref} className="bg-[#060911] text-white">
         <div className="mx-auto max-w-4xl px-5 py-20 md:px-8">
           {policy.map((p, i) => (
             <div key={p.title} data-reveal className="grid gap-4 border-t border-white/10 py-8 md:grid-cols-[80px_1fr_2fr]">
-              <span className="text-[12px] tracking-[0.2em] text-[#d4894a]">{String(i + 1).padStart(2, "0")}</span>
+              <span className="text-[12px] tracking-[0.2em] text-[#3b8ee0]">{String(i + 1).padStart(2, "0")}</span>
               <h2 className="font-display text-3xl font-semibold leading-none">{p.title}</h2>
               <p className="text-[16px] leading-relaxed text-white/70">{p.text}</p>
             </div>
@@ -49,21 +49,21 @@ export function Sitemap() {
   return (
     <>
       <PageHero kicker="Site map" title="Every page, listed." crumbs={[{ label: "Site map" }]} />
-      <section className="bg-[#07080a] text-white">
+      <section className="bg-[#060911] text-white">
         <div className="mx-auto grid max-w-[1400px] gap-12 px-5 py-20 md:grid-cols-2 md:px-8">
           <div>
             <h2 className="font-display text-3xl font-semibold">Pages</h2>
             <ul className="mt-5 border-t border-white/10">
               <li className="border-b border-white/10">
                 <Link to="/products" className="group block py-4">
-                  <span className="font-display text-2xl transition group-hover:text-[#d4894a]">Products</span>
+                  <span className="font-display text-2xl transition group-hover:text-[#3b8ee0]">Products</span>
                   <span className="mt-1 block text-sm text-white/50">The full range, comparison and search.</span>
                 </Link>
               </li>
               {pages.map((p) => (
                 <li key={p.to} className="border-b border-white/10">
                   <Link to={p.to} className="group block py-4">
-                    <span className="font-display text-2xl transition group-hover:text-[#d4894a]">{p.label}</span>
+                    <span className="font-display text-2xl transition group-hover:text-[#3b8ee0]">{p.label}</span>
                     <span className="mt-1 block text-sm text-white/50">{blurbs[p.to]}</span>
                   </Link>
                 </li>
@@ -76,7 +76,7 @@ export function Sitemap() {
               {families.map((f) => (
                 <li key={f.id} className="border-b border-white/10">
                   <Link to={`/products/${f.id}`} className="group flex items-baseline justify-between gap-4 py-4">
-                    <span className="font-display text-2xl transition group-hover:text-[#d4894a]">{f.name}</span>
+                    <span className="font-display text-2xl transition group-hover:text-[#3b8ee0]">{f.name}</span>
                     <span className="text-[12px] text-white/40">{f.group}</span>
                   </Link>
                 </li>
@@ -93,7 +93,7 @@ export function NotFound() {
   return (
     <>
       <PageHero kicker="404" title="No such page." intro="The page you asked for is not part of this site." />
-      <section className="bg-[#07080a] px-5 pb-24 pt-10 text-white md:px-8">
+      <section className="bg-[#060911] px-5 pb-24 pt-10 text-white md:px-8">
         <div className="mx-auto flex max-w-[1400px] flex-wrap gap-3">
           <LinkButton to="/">Go home</LinkButton>
           <LinkButton to="/products" variant="ghost">

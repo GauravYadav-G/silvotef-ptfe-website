@@ -14,14 +14,14 @@ export default function QualityPage() {
         crumbs={[{ label: "Quality" }]}
         aside={
           <div className="border border-white/15 bg-black/40 p-6 backdrop-blur">
-            <p className="text-[11px] uppercase tracking-[0.2em] text-[#d4894a]">Certified</p>
+            <p className="text-[11px] uppercase tracking-[0.2em] text-[#3b8ee0]">Certified</p>
             <p className="mt-2 font-display text-4xl font-semibold leading-none">ISO 9001</p>
             <p className="mt-3 text-sm text-white/60">And LCSO approval norms for defence electronics.</p>
           </div>
         }
       />
 
-      <section className="bg-[#0b0d10] text-white">
+      <section className="bg-[#0a101b] text-white">
         <div className="mx-auto grid max-w-[1400px] gap-10 px-5 py-20 md:grid-cols-2 md:px-8">
           <div>
             <Kicker>Quality system</Kicker>
@@ -47,7 +47,7 @@ export default function QualityPage() {
         </div>
       </section>
 
-      <section className="border-t border-white/10 bg-[#07080a] text-white">
+      <section className="border-t border-white/10 bg-[#060911] text-white">
         <div className="mx-auto max-w-[1400px] px-5 py-20 md:px-8">
           <Kicker>Reliability testing</Kicker>
           <h2 className="mt-4 max-w-2xl font-display text-4xl font-semibold leading-[0.98] md:text-5xl">
@@ -69,7 +69,7 @@ export default function QualityPage() {
 
       <PtfeAdvantages />
 
-      <section className="border-t border-white/10 bg-[#0b0d10] text-white">
+      <section className="border-t border-white/10 bg-[#0a101b] text-white">
         <div className="mx-auto max-w-[1400px] px-5 py-20 md:px-8">
           <Kicker>Standards</Kicker>
           <h2 className="mt-4 max-w-2xl font-display text-4xl font-semibold leading-[0.98] md:text-5xl">
@@ -81,14 +81,14 @@ export default function QualityPage() {
         </div>
       </section>
 
-      <section className="bg-[#07080a] text-white">
+      <section className="bg-[#060911] text-white">
         <div className="mx-auto grid max-w-[1400px] gap-12 px-5 py-20 md:grid-cols-2 md:px-8">
           <div>
             <Kicker>Our strengths</Kicker>
             <ul className="mt-5 border-t border-white/10">
               {strengths.map((s) => (
                 <li key={s} className="flex gap-4 border-b border-white/10 py-4 text-[16px] text-white/80">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-[#d4894a]" />
+                  <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-[#3b8ee0]" />
                   {s}
                 </li>
               ))}
@@ -101,7 +101,7 @@ export default function QualityPage() {
             </p>
             <ul className="mt-5 grid gap-px border border-white/10 bg-white/10 sm:grid-cols-2">
               {packaging.map((p) => (
-                <li key={p} className="bg-[#07080a] p-4 text-sm text-white/70">
+                <li key={p} className="bg-[#060911] p-4 text-sm text-white/70">
                   {p}
                 </li>
               ))}

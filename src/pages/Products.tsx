@@ -31,7 +31,7 @@ export function ProductsIndex() {
         intro="Hook-up wires to coaxial cable, all insulated in PTFE and built to MIL-W-16878, BS 3G 210 and JSS 51034. Choose a family to see its construction, specification and standards."
         crumbs={[{ label: "Products" }]}
       />
-      <section className="bg-[#0b0d10] text-white">
+      <section className="bg-[#0a101b] text-white">
         <div className="mx-auto max-w-[1400px] px-5 py-14 md:px-8">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div className="flex flex-wrap gap-2">
@@ -41,7 +41,7 @@ export function ProductsIndex() {
                   onClick={() => setGroup(g)}
                   className={cn(
                     "border px-3 py-1.5 text-[12px]",
-                    group === g ? "border-[#d4894a] text-[#d4894a]" : "border-white/15 text-white/55 hover:text-white",
+                    group === g ? "border-[#3b8ee0] text-[#3b8ee0]" : "border-white/15 text-white/55 hover:text-white",
                   )}
                 >
                   {g}
@@ -73,9 +73,9 @@ export function ProductsIndex() {
                 >
                   <Link
                     to={`/products/${f.id}`}
-                    className="group flex h-full flex-col border border-white/10 bg-gradient-to-b from-white/[0.03] to-transparent transition hover:border-[#d4894a]/60"
+                    className="group flex h-full flex-col border border-white/10 bg-gradient-to-b from-white/[0.03] to-transparent transition hover:border-[#3b8ee0]/60"
                   >
-                    <div className="relative aspect-[5/4] overflow-hidden bg-[#0a0c0f]">
+                    <div className="relative aspect-[5/4] overflow-hidden bg-[#080d17]">
                       <img
                         src={f.img}
                         alt={f.name}
@@ -84,7 +84,7 @@ export function ProductsIndex() {
                       />
                     </div>
                     <div className="flex flex-1 flex-col p-5">
-                      <p className="text-[11px] uppercase tracking-[0.18em] text-[#d4894a]">{f.group}</p>
+                      <p className="text-[11px] uppercase tracking-[0.18em] text-[#3b8ee0]">{f.group}</p>
                       <h3 className="mt-2 font-display text-2xl font-semibold leading-tight">{f.name}</h3>
                       <p className="mt-2 flex-1 text-sm leading-relaxed text-white/60">{f.summary}</p>
                       <div className="mt-4 flex flex-wrap gap-2">
@@ -103,7 +103,7 @@ export function ProductsIndex() {
           {list.length === 0 && (
             <p className="mt-10 text-white/60">
               Nothing matches “{q}”. Try a standard such as JSS, or a family such as coaxial. Custom constructions are
-              designed to order — <Link to="/contact" className="text-[#d4894a]">write to the works</Link>.
+              designed to order — <Link to="/contact" className="text-[#3b8ee0]">write to the works</Link>.
             </p>
           )}
 
@@ -123,7 +123,7 @@ export function ProductsIndex() {
                   {families.map((f) => (
                     <tr key={f.id} className="border-t border-white/10 transition hover:bg-white/[0.03]">
                       <td className="px-4 py-3">
-                        <Link to={`/products/${f.id}`} className="text-white hover:text-[#d4894a]">
+                        <Link to={`/products/${f.id}`} className="text-white hover:text-[#3b8ee0]">
                           {f.name}
                         </Link>
                       </td>
@@ -175,7 +175,7 @@ export function ProductDetail({ id }: { id: string }) {
         crumbs={[{ label: "Products", to: "/products" }, { label: f.short }]}
         aside={
           <div className="mx-auto w-full max-w-[360px]">
-            <div className="overflow-hidden border border-white/10 bg-[#0a0c0f]">
+            <div className="overflow-hidden border border-white/10 bg-[#080d17]">
               {viewMode === "photo" ? (
                 <img src={f.img} alt={f.name} className="aspect-[5/4] w-full object-cover" />
               ) : (
@@ -198,7 +198,7 @@ export function ProductDetail({ id }: { id: string }) {
                   className={cn(
                     "border px-2.5 py-1 text-[11px] tracking-[0.08em] transition",
                     viewMode === mode
-                      ? "border-[#d4894a] text-[#d4894a]"
+                      ? "border-[#3b8ee0] text-[#3b8ee0]"
                       : "border-white/15 text-white/50 hover:text-white",
                   )}
                 >
@@ -209,7 +209,7 @@ export function ProductDetail({ id }: { id: string }) {
           </div>
         }
       />
-      <section className="bg-[#0b0d10] text-white">
+      <section className="bg-[#0a101b] text-white">
         <div className="mx-auto max-w-[1400px] px-5 py-16 md:px-8">
           <div className="grid gap-px border border-white/10 bg-white/10 sm:grid-cols-3">
             {[
@@ -217,9 +217,9 @@ export function ProductDetail({ id }: { id: string }) {
               ["Voltage", f.voltage],
               ["Standards", f.standards.join(" · ")],
             ].map(([k, v]) => (
-              <div key={k} className="bg-[#0b0d10] p-6">
+              <div key={k} className="bg-[#0a101b] p-6">
                 <div className="text-[11px] uppercase tracking-[0.18em] text-white/40">{k}</div>
-                <div className="mt-2 font-display text-2xl leading-tight text-[#d4894a]">{v}</div>
+                <div className="mt-2 font-display text-2xl leading-tight text-[#3b8ee0]">{v}</div>
               </div>
             ))}
           </div>
@@ -249,7 +249,7 @@ export function ProductDetail({ id }: { id: string }) {
               <ul className="mt-4 space-y-3">
                 {f.build.map((b) => (
                   <li key={b} className="flex gap-3 text-[15px] text-white/75">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-[#d4894a]" />
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-[#3b8ee0]" />
                     {b}
                   </li>
                 ))}
@@ -262,7 +262,7 @@ export function ProductDetail({ id }: { id: string }) {
                     <button
                       key={s.id}
                       onClick={() => open({ type: "standard", id: s.id })}
-                      className="border border-white/15 px-3 py-1.5 text-[12px] text-white/70 transition hover:border-[#d4894a] hover:text-[#d4894a]"
+                      className="border border-white/15 px-3 py-1.5 text-[12px] text-white/70 transition hover:border-[#3b8ee0] hover:text-[#3b8ee0]"
                     >
                       About {s.code} ›
                     </button>
@@ -293,11 +293,11 @@ export function ProductDetail({ id }: { id: string }) {
                 <Link
                   key={r.id}
                   to={`/products/${r.id}`}
-                  className="group flex items-center gap-5 border border-white/10 p-4 transition hover:border-[#d4894a]/60"
+                  className="group flex items-center gap-5 border border-white/10 p-4 transition hover:border-[#3b8ee0]/60"
                 >
                   <CableArt kind={r.id} className="h-20 w-20 shrink-0 transition group-hover:scale-110" />
                   <span>
-                    <span className="block text-[11px] uppercase tracking-[0.16em] text-[#d4894a]">{r.group}</span>
+                    <span className="block text-[11px] uppercase tracking-[0.16em] text-[#3b8ee0]">{r.group}</span>
                     <span className="mt-1 block font-display text-xl leading-tight">{r.name}</span>
                   </span>
                 </Link>

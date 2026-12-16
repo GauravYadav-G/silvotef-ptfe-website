@@ -12,7 +12,7 @@ export default function ContactPage() {
         intro={`Contact person: ${contactInfo.person}. Describe what the cable must survive and attach the lines you have specified.`}
         crumbs={[{ label: "Contact" }]}
       />
-      <section className="bg-[#07080a] text-white">
+      <section className="bg-[#060911] text-white">
         <div className="mx-auto grid max-w-[1400px] gap-12 px-5 py-20 md:grid-cols-2 md:px-8">
           <div className="border border-white/10 p-6 md:p-8">
             <Kicker>Enquiry</Kicker>
@@ -35,7 +35,7 @@ export default function ContactPage() {
                       ))}
                     </p>
                     <a
-                      className="mt-4 inline-block text-[13px] text-[#d4894a]"
+                      className="mt-4 inline-block text-[13px] text-[#3b8ee0]"
                       target="_blank"
                       rel="noopener noreferrer"
                       href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(o.query)}`}
@@ -57,7 +57,7 @@ export default function ContactPage() {
                   <dt className="text-white/40">Mobile</dt>
                   <dd>
                     {contactInfo.mobiles.map((m) => (
-                      <a key={m} className="mr-4 hover:text-[#d4894a]" href={`tel:${m.replace(/\s/g, "")}`}>
+                      <a key={m} className="mr-4 hover:text-[#3b8ee0]" href={`tel:${m.replace(/\s/g, "")}`}>
                         {m}
                       </a>
                     ))}
@@ -66,7 +66,7 @@ export default function ContactPage() {
                 <div className="grid gap-1 py-3 sm:grid-cols-[110px_1fr]">
                   <dt className="text-white/40">Phone</dt>
                   <dd>
-                    <a className="hover:text-[#d4894a]" href={`tel:${contactInfo.phone.replace(/\s/g, "")}`}>
+                    <a className="hover:text-[#3b8ee0]" href={`tel:${contactInfo.phone.replace(/\s/g, "")}`}>
                       {contactInfo.phone}
                     </a>
                   </dd>
@@ -75,7 +75,7 @@ export default function ContactPage() {
                   <dt className="text-white/40">Email</dt>
                   <dd className="space-y-1">
                     {contactInfo.emails.map((m) => (
-                      <a key={m} className="block hover:text-[#d4894a]" href={`mailto:${m}`}>
+                      <a key={m} className="block hover:text-[#3b8ee0]" href={`mailto:${m}`}>
                         {m}
                       </a>
                     ))}

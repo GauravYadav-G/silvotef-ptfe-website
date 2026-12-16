@@ -71,8 +71,8 @@ export function btnClass(variant: Variant = "solid", className?: string) {
   const styles: Record<Variant, string> = {
     solid: "bg-[#e8eef3] text-[#121418] hover:bg-white",
     ghost: "border border-white/25 text-white hover:border-white bg-transparent",
-    copper: "bg-[#d4894a] text-[#1a1008] hover:bg-[#e4a56a]",
-    line: "bg-transparent border-b border-current/40 rounded-none px-0 py-1 hover:border-[#d4894a]",
+    copper: "bg-[#2878c0] text-white hover:bg-[#3b8ee0]",
+    line: "bg-transparent border-b border-current/40 rounded-none px-0 py-1 hover:border-[#3b8ee0]",
   };
   return cn(
     "inline-flex items-center justify-center gap-2 px-5 py-2.5 text-[13px] tracking-wide transition-colors duration-300 disabled:opacity-40",
@@ -131,7 +131,7 @@ export function Kicker({
   ...rest
 }: { children: ReactNode; className?: string } & HTMLAttributes<HTMLParagraphElement>) {
   return (
-    <p className={cn("text-[11px] uppercase tracking-[0.28em] text-[#d4894a]", className)} {...rest}>
+    <p className={cn("text-[11px] uppercase tracking-[0.28em] text-[#3b8ee0]", className)} {...rest}>
       {children}
     </p>
   );
@@ -147,7 +147,7 @@ export function Field({ label, children }: { label: string; children: ReactNode 
 }
 
 export const fieldClass =
-  "w-full bg-transparent border-0 border-b border-white/20 py-2.5 text-[15px] text-white outline-none placeholder:text-white/30 focus:border-[#d4894a]";
+  "w-full bg-transparent border-0 border-b border-white/20 py-2.5 text-[15px] text-white outline-none placeholder:text-white/30 focus:border-[#3b8ee0]";
 
 export function WireMark({ className }: { className?: string }) {
   return (
@@ -155,7 +155,7 @@ export function WireMark({ className }: { className?: string }) {
       <g fill="none" stroke="currentColor" strokeLinecap="round">
         <circle cx="100" cy="100" r="78" strokeWidth="0.7" />
         <circle cx="100" cy="100" r="54" strokeWidth="0.45" />
-        <circle cx="100" cy="100" r="22" stroke="#d4894a" strokeWidth="1.2" />
+        <circle cx="100" cy="100" r="22" stroke="#3b8ee0" strokeWidth="1.2" />
         <path strokeWidth="0.6" d="M100 8c28 18 46 48 46 92s-18 74-46 92" />
         <path strokeWidth="0.6" d="M100 8C72 26 54 56 54 100s18 74 46 92" />
         <path strokeWidth="0.45" d="M22 100h156M100 22v156" opacity="0.45" />

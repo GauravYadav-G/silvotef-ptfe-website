@@ -58,7 +58,7 @@ export function Progress() {
   });
   return (
     <div className="fixed left-0 top-0 z-[60] h-px w-full bg-white/5">
-      <div ref={bar} className="h-full origin-left scale-x-0 bg-[#d4894a]" />
+      <div ref={bar} className="h-full origin-left scale-x-0 bg-[#3b8ee0]" />
     </div>
   );
 }
@@ -105,13 +105,13 @@ export function Loader({ onDone }: { onDone: () => void }) {
     return (
       <>
         <motion.div
-          className="fixed inset-x-0 top-0 z-[90] h-1/2 bg-[#07080a]"
+          className="fixed inset-x-0 top-0 z-[90] h-1/2 bg-[#060911]"
           initial={{ y: 0 }}
           animate={{ y: "-100%" }}
           transition={{ duration: 0.8, ease: [0.76, 0, 0.24, 1] }}
         />
         <motion.div
-          className="fixed inset-x-0 bottom-0 z-[90] h-1/2 bg-[#07080a]"
+          className="fixed inset-x-0 bottom-0 z-[90] h-1/2 bg-[#060911]"
           initial={{ y: 0 }}
           animate={{ y: "100%" }}
           transition={{ duration: 0.8, ease: [0.76, 0, 0.24, 1] }}
@@ -121,22 +121,25 @@ export function Loader({ onDone }: { onDone: () => void }) {
   }
 
   return (
-    <div className="fixed inset-0 z-[90] flex flex-col items-center justify-center bg-[#07080a] text-white">
-      <WireMark className="h-36 w-36" />
-      <div className="-mt-24 text-center">
-        <div className="font-display text-[18px] tracking-[0.42em]">SILVOTEF</div>
-        <div className="mt-1 text-[9px] tracking-[0.36em] text-white/55">PTFE ELECTRONICS</div>
+    <div className="fixed inset-0 z-[90] flex flex-col items-center justify-center bg-[#060911] text-white">
+      <div className="relative flex flex-col items-center">
+        <WireMark className="h-28 w-28 opacity-40" />
+        <OfficialLogo imgClassName="h-10" className="mt-4" />
       </div>
-      <div className="mt-14 w-44">
+      <div className="mt-5 text-center">
+        <div className="font-display text-[18px] tracking-[0.42em]">SILVOTEF</div>
+        <div className="mt-1.5 text-[9px] tracking-[0.36em] text-white/55">PTFE ELECTRONICS</div>
+      </div>
+      <div className="mt-10 w-44">
         <div className="h-px bg-white/15">
-          <div className="h-px bg-[#d4894a]" style={{ width: `${count}%` }} />
+          <div className="h-px bg-[#3b8ee0]" style={{ width: `${count}%` }} />
         </div>
         <div className="mt-3 flex justify-between text-[10px] tracking-[0.2em] text-white/45">
           <span>GHAZIABAD</span>
           <span>{String(count).padStart(3, "0")}</span>
         </div>
       </div>
-      <button onClick={finish} className="mt-8 text-[11px] uppercase tracking-[0.22em] text-white/45">
+      <button onClick={finish} className="mt-8 text-[11px] uppercase tracking-[0.22em] text-white/45 hover:text-white">
         Enter the works
       </button>
     </div>
@@ -177,7 +180,7 @@ export function FixedNav() {
       initial={false}
       animate={{ y: visible ? 0 : -100, opacity: visible ? 1 : 0 }}
       transition={{ duration: 0.5, ease: [0.76, 0, 0.24, 1] }}
-      className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#07080a]/88 backdrop-blur-md"
+      className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#060911]/88 backdrop-blur-md"
       onMouseLeave={closeMega}
     >
       <div className="mx-auto flex h-16 max-w-[1400px] items-center justify-between gap-4 px-5 md:px-8">
@@ -201,7 +204,7 @@ export function FixedNav() {
             >
               {item.label}
               {isActive(item.to) && (
-                <motion.span layoutId="nav-underline" className="absolute inset-x-0 -bottom-1 h-px bg-[#d4894a]" />
+                <motion.span layoutId="nav-underline" className="absolute inset-x-0 -bottom-1 h-px bg-[#3b8ee0]" />
               )}
             </Link>
           ))}
@@ -213,7 +216,7 @@ export function FixedNav() {
           <button onClick={() => open({ type: "enquiry" })} className="relative text-[11px] tracking-[0.16em]">
             Enquiry
             {lines.length > 0 && (
-              <span className="absolute -right-3 -top-2 grid h-4 min-w-4 place-items-center bg-[#d4894a] px-1 text-[9px] text-black">
+              <span className="absolute -right-3 -top-2 grid h-4 min-w-4 place-items-center bg-[#3b8ee0] px-1 text-[9px] text-black">
                 {lines.length}
               </span>
             )}
@@ -233,14 +236,14 @@ export function FixedNav() {
             transition={{ duration: 0.22 }}
             onMouseEnter={openMega}
             onMouseLeave={closeMega}
-            className="absolute inset-x-0 top-full hidden border-b border-white/10 bg-[#0b0d10]/97 backdrop-blur-xl lg:block"
+            className="absolute inset-x-0 top-full hidden border-b border-white/10 bg-[#0a101b]/97 backdrop-blur-xl lg:block"
           >
             <div className="mx-auto grid max-w-[1400px] grid-cols-[1fr_3fr] gap-8 px-8 py-8">
               <div>
-                <p className="text-[11px] uppercase tracking-[0.22em] text-[#d4894a]">Product range</p>
+                <p className="text-[11px] uppercase tracking-[0.22em] text-[#3b8ee0]">Product range</p>
                 <p className="mt-3 font-display text-3xl font-semibold leading-none">Nine families.</p>
                 <p className="mt-3 text-sm text-white/55">PTFE insulated wires, cables and sleeves built to MIL, BS and JSS standards.</p>
-                <Link to="/products" className="mt-5 inline-block text-[13px] text-[#d4894a]">
+                <Link to="/products" className="mt-5 inline-block text-[13px] text-[#3b8ee0]">
                   View all products ›
                 </Link>
               </div>
@@ -278,7 +281,7 @@ export function ToastStack() {
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 8 }}
-            className="border border-white/10 border-l-2 border-l-[#d4894a] bg-[#111]/92 px-4 py-3 text-[13px] backdrop-blur"
+            className="border border-white/10 border-l-2 border-l-[#3b8ee0] bg-[#111]/92 px-4 py-3 text-[13px] backdrop-blur"
           >
             {t.message}
           </motion.div>

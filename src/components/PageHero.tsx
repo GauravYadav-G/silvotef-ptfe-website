@@ -35,9 +35,9 @@ export function PageHero({
   );
 
   return (
-    <section ref={ref} className="relative overflow-hidden border-b border-white/10 bg-[#07080a] pt-28 text-white md:pt-36">
+    <section ref={ref} className="relative overflow-hidden border-b border-white/10 bg-[#060911] pt-28 text-white md:pt-36">
       <div className="grid-bg absolute inset-0 opacity-50" />
-      <div className="ph-glow pointer-events-none absolute -right-32 top-0 h-[520px] w-[520px] rounded-full bg-[#d4894a]/20 blur-[120px]" />
+      <div className="ph-glow pointer-events-none absolute -right-32 top-0 h-[520px] w-[520px] rounded-full bg-[#3b8ee0]/20 blur-[120px]" />
       <div className="relative mx-auto grid max-w-[1400px] items-end gap-10 px-5 pb-16 md:px-8 lg:grid-cols-[1.4fr_0.6fr]">
         <div>
           <nav aria-label="Breadcrumb" className="ph-fade flex flex-wrap gap-2 text-[11px] uppercase tracking-[0.18em] text-white/45">
@@ -57,7 +57,7 @@ export function PageHero({
               </span>
             ))}
           </nav>
-          <p className="ph-fade mt-6 text-[11px] uppercase tracking-[0.28em] text-[#d4894a]">{kicker}</p>
+          <p className="ph-fade mt-6 text-[11px] uppercase tracking-[0.28em] text-[#3b8ee0]">{kicker}</p>
           <h1 className="mt-3 font-display text-[clamp(2.6rem,6.4vw,5.6rem)] font-semibold leading-[0.94] tracking-[-0.03em]">
             {title.split(" ").map((w, i) => (
               <span key={`${w}-${i}`} className="inline-block overflow-hidden pb-[0.12em] align-bottom">
